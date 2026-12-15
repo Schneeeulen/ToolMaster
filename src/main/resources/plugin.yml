@@ -1,10 +1,11 @@
 name: ToolMaster
 main: owl.schneeeule.toolMaster.ToolMaster
-prefix: Toolmaster
+prefix: ToolMaster
 author: Schneeeule_
 description: Opens a simple inventory containing all essential tools for survival building
 version: ${project.version}
 api-version: 1.21
+default-permission: op
 
 permissions:
   toolmaster.command:

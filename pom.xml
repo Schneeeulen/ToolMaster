@@ -6,7 +6,7 @@
 
     <groupId>owl.schneeeule</groupId>
     <artifactId>ToolMaster</artifactId>
-    <version>1.1-Release</version>
+    <version>1.2</version>
     <packaging>jar</packaging>
 
     <name>ToolMaster</name>
